@@ -4,13 +4,13 @@
 
 <hr>
 
-#### Estatísticas
+### Estatísticas
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=yohana-oti&langs_count=4&theme=synthwave)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=4&theme=synthwave)
 
 <hr>
 
-#### Linguagens de programação em desenvolvimento...
+### Linguagens de programação em desenvolvimento...
 
 <div>
   <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white">
@@ -19,7 +19,7 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white">
 </div>
 
-#### Outras tecnologias em aprendizado...
+### Outras tecnologias em aprendizado...
 
 <div>
   <img src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white">
@@ -33,7 +33,7 @@
 
 <hr>
 
-#### Redes Sociais
+### Redes Sociais
 
 <div>
     <a href="malito:yohanaharumi0@gmail.com">
