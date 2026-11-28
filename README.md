@@ -2,7 +2,13 @@
 
 📖 Atualmente estou procurando aprender sobre programação no geral e encontrar meu lugar na área de TI!
 
+<hr>
+
+#### Estatísticas
+
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=yohana-oti&langs_count=4&theme=synthwave)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&langs_count=4&theme=synthwave)
+
+<hr>
 
 #### Linguagens de programação em desenvolvimento...
 
